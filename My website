@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rakib Hasan - Personal Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .card {
+            background: #ffffff;
+            width: 100%;
+            max-width: 420px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 30px;
+        }
+
+        .cover {
+            height: 120px;
+            background: linear-gradient(90deg, #00c6ff, #0072ff);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid #ffffff;
+            margin-top: -60px;
+            object-fit: cover;
+            background-color: #e0e0e0;
+        }
+
+        .info {
+            padding: 15px 25px;
+        }
+
+        .info h1 {
+            font-size: 24px;
+            color: #1e3c72;
+            margin-bottom: 5px;
+        }
+
+        .info .title {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+            font-weight: 500;
+        }
+
+        .info .bio {
+            font-size: 14px;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding: 0 30px;
+        }
+
+        .btn {
+            display: block;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 30px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-fb {
+            background-color: #1877f2;
+            color: #ffffff;
+        }
+
+        .btn-ig {
+            background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+            color: #ffffff;
+        }
+
+        .btn-wa {
+            background-color: #25d366;
+            color: #ffffff;
+        }
+
+        .btn-mail {
+            background-color: #333333;
+            color: #ffffff;
+        }
+
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- কভার সেকশন -->
+        <div class="cover"></div>
+
+        <!-- প্রোফাইল ছবি: নিচের src="" এর ভেতর আপনার ছবির নাম বা লিংক দিন -->
+        <img src="https://via.placeholder.com/150" alt="Rakib Hasan" class="profile-img">
+
+        <!-- নাম ও বায়ো -->
+        <div class="info">
+            <h1>Rakib Hasan</h1>
+            <p class="title">খুলনা, বাংলাদেশ | Digital Creator</p>
+            <p class="bio">
+                হ্যালো! আমি রাকিব হাসান। আমার ব্যক্তিগত ওয়েব পেজে আপনাকে স্বাগতম। 
+                আমার সম্পর্কে আরও জানতে বা যোগাযোগ করতে নিচের লিংকগুলোতে ক্লিক করুন।
+            </p>
+        </div>
+
+        <!-- সোশ্যাল মিডিয়া বাটনসমূহ -->
+        <div class="links">
+            <a href="https://www.facebook.com/rakibhasan999666" target="_blank" class="btn btn-fb">
+                Facebook Profile
+            </a>
+            <a href="https://wa.me/8801XXXXXXXXX" target="_blank" class="btn btn-wa">
+                WhatsApp
+            </a>
+            <a href="https://www.instagram.com/" target="_blank" class="btn btn-ig">
+                Instagram
